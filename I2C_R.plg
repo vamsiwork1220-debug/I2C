@@ -1,0 +1,186 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+M:\I2C_READ\I2C_R.uvproj
+Project File Date:  12/19/2025
+
+<h2>Output:</h2>
+Build target 'Target 1'
+assembling startup_LPC17xx.s...
+compiling I2C_WR.c...
+linking...
+Program Size: Code=668 RO-data=212 RW-data=0 ZI-data=608  
+"I2C_R.axf" - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\lcd.h(5): warning:  #1295-D: Deprecated declaration lcd_config - give arg types
+M:\I2C-WRITE\lcd.h(9): error:  #70: incomplete type is not allowed
+M:\I2C-WRITE\lcd.h(11): error:  #65: expected a ";"
+M:\I2C-WRITE\lcd.h(5): warning:  #1295-D: Deprecated declaration lcd_config - give arg types
+M:\I2C-WRITE\lcd.h(11): error:  #65: expected a ";"
+M:\I2C-WRITE\I2C_WR.c(24): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(24): warning:  #223-D: function "i2c_read" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(25): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(41): error:  #169: expected a declaration
+M:\I2C-WRITE\I2C_WR.c(70): warning: At end of source:  #12-D: parsing restarts here after previous syntax error
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\lcd.h(9): error:  #70: incomplete type is not allowed
+M:\I2C-WRITE\lcd.h(11): error:  #65: expected a ";"
+M:\I2C-WRITE\lcd.h(11): error:  #65: expected a ";"
+M:\I2C-WRITE\I2C_WR.c(24): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(24): warning:  #223-D: function "i2c_read" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(25): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(41): error:  #169: expected a declaration
+M:\I2C-WRITE\I2C_WR.c(70): warning: At end of source:  #12-D: parsing restarts here after previous syntax error
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(24): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(24): warning:  #223-D: function "i2c_read" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(25): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(41): error:  #169: expected a declaration
+M:\I2C-WRITE\I2C_WR.c(70): warning: At end of source:  #12-D: parsing restarts here after previous syntax error
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(24): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(24): warning:  #223-D: function "i2c_read" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(25): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(41): error:  #169: expected a declaration
+M:\I2C-WRITE\I2C_WR.c(71): warning: At end of source:  #12-D: parsing restarts here after previous syntax error
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(24): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(24): warning:  #223-D: function "i2c_read" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(25): warning:  #223-D: function "lcd_data" declared implicitly
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(25): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(25): warning:  #223-D: function "i2c_read" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(26): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(72): error:  #159: declaration is incompatible with previous "i2c_read" (declared at line 25)
+M:\I2C-WRITE\I2C_WR.c(79): warning:  #1-D: last line of file ends without a newline
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(26): error:  #20: identifier "b" is undefined
+M:\I2C-WRITE\I2C_WR.c(27): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(80): warning:  #1-D: last line of file ends without a newline
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(28): warning:  #223-D: function "lcd_data" declared implicitly
+M:\I2C-WRITE\I2C_WR.c(81): warning:  #1-D: last line of file ends without a newline
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(3): error:  #5: cannot open source input file "lcd.h": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(3): error:  #5: cannot open source input file "lcd.h": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+M:\I2C-WRITE\I2C_WR.c(3): error:  #5: cannot open source input file "lcd.h": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+I2C_WR.c: Error:  #5: cannot open source input file "M:\I2C-WRITE\I2C_WR.c": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_WR.c...
+I2C_WR.c(28): warning:  #223-D: function "lcd_data" declared implicitly
+I2C_WR.c(81): warning:  #1-D: last line of file ends without a newline
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_wr.o).
+I2C_R.axf: Error: L6218E: Undefined symbol lcd_data (referred from i2c_wr.o).
+Target not created
+Build target 'Target 1'
+compiling I2C_receiver.c...
+M:\I2C-WRITE\I2C_receiver.c(3): error:  #5: cannot open source input file "lcd.h": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_receiver.c...
+M:\I2C-WRITE\I2C_receiver.c(4): error:  #5: cannot open source input file "lcdfunction.c": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_receiver.c...
+M:\I2C-WRITE\I2C_receiver.c(4): error:  #5: cannot open source input file "lcdfunction.c": No such file or directory
+Target not created
+Build target 'Target 1'
+compiling I2C_receiver.c...
+M:\I2C-WRITE\I2C_receiver.c(82): warning:  #1-D: last line of file ends without a newline
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_receiver.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_receiver.o).
+Target not created
+Build target 'Target 1'
+compiling I2C_receiver.c...
+linking...
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_config (referred from i2c_receiver.o).
+I2C_R.axf: Error: L6218E: Undefined symbol i2c_start (referred from i2c_receiver.o).
+Target not created
+Build target 'Target 1'
+compiling I2C_receiver.c...
+M:\I2C-WRITE\I2C_receiver.c(101): warning:  #1-D: last line of file ends without a newline
+linking...
+Program Size: Code=1092 RO-data=432 RW-data=4 ZI-data=612  
+"I2C_R.axf" - 0 Error(s), 1 Warning(s).
+Build target 'Target 1'
+compiling I2C_receiver.c...
+linking...
+Program Size: Code=1092 RO-data=432 RW-data=4 ZI-data=612  
+"I2C_R.axf" - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: Code=1092 RO-data=432 RW-data=4 ZI-data=612  
+FromELF: creating hex file...
+"receiver.axf" - 0 Error(s), 0 Warning(s).
